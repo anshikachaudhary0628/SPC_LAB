@@ -1,0 +1,5 @@
+Aim: To write user-defined functions for calculating factorial, checking a prime number, and swapping two numbers.
+Tools/Technology: VS Code, GCC Compiler
+Description: Three separate functions are implemented and called from main() to demonstrate function reuse, including swapping using pointers.
+Concept Used: User-defined functions, call by reference
+How to Run: Run the program and enter the required numbers at each prompt.
