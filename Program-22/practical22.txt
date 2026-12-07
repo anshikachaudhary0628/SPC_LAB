@@ -1,0 +1,5 @@
+Aim: To store marks of students in an array, calculate total, average, and find the highest/lowest marks, and implement a 2D array for matrix addition.
+Tools/Technology: VS Code, GCC Compiler
+Description: The program processes a list of student marks for statistics, then separately adds two matrices using 2D arrays.
+Concept Used: Arrays, 2D arrays, matrix addition
+How to Run: Run the program, enter the number of students and their marks, then enter two matrices for addition.
