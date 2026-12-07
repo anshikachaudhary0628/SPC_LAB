@@ -1,0 +1,5 @@
+Aim: To write a menu-driven program demonstrating in-built string functions like strlen, strcat, strcpy, strcmp, and strrev.
+Tools/Technology: VS Code, GCC Compiler, string.h library
+Description: A menu lets the user choose a string operation to perform, and the corresponding library function is used to process the input string.
+Concept Used: Strings, string.h functions, menu-driven programming
+How to Run: Run the program, select an option from the menu, and enter the required string(s).
