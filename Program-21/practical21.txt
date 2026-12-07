@@ -1,0 +1,5 @@
+Aim: To experiment with auto, static, register, and extern variables.
+Tools/Technology: VS Code, GCC Compiler
+Description: Variables of different storage classes are declared and their behavior is observed across multiple function calls.
+Concept Used: Storage classes, variable scope and lifetime
+How to Run: Compile and run the program; observe how the static variable retains its value across calls.
